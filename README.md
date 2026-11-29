@@ -5,7 +5,8 @@ Android 17 / iQOO 15（V2505 / PD2505）临时 root 工具，
 取 ksud 与内核模块完成装载。**不写任何分区、不解 BL 锁，重启即失效。**
 
 - 包名：`com.dsh.oneroot`
-- 版本：3.28（versionCode 49）
+- 版本：3.29（versionCode 50）
+- 源码地址：https://github.com/jing032-ai/pd2505-oneroot
 - 适配内核：`6.12.58-android16-6-gdf8d34cadbf7-abogki584560711-4k`
 - 适配管理器：KernelSU / KernelSU-Next / SukiSU Nova / SukiSU Ultra / ReSukiSU / FinaSU
 

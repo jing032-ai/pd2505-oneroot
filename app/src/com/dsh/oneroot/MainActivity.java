@@ -513,6 +513,12 @@ public class MainActivity extends Activity {
                 "https://github.com/marin-m/vmlinux-to-elf");
         sb.append("· Android SDK Build-Tools（aapt2 / d8 / apksigner，Apache-2.0）与 Android NDK / LLVM（Apache-2.0 with LLVM exceptions）：构建工具链\n");
 
+        appendBold(sb, "源码");
+        sb.append("本 APK 对应的完整源码（GPL-2.0）公开在 GitHub，含 App 工程、exp 源码与上游基线：\n");
+        appendLink(sb, "github.com/jing032-ai/pd2505-oneroot",
+                "https://github.com/jing032-ai/pd2505-oneroot");
+        sb.append("\n");
+
         appendBold(sb, "许可证声明");
         sb.append("上游 woshigenm/CVE-2026-99491-FANXIAOCHAO 为 GPL-2.0-only。\n");
         sb.append("本 App 内置的 exp / ko_patch / ksu_boot 属其衍生作品，再分发本 APK 时须保持 GPL-2.0-only，");
