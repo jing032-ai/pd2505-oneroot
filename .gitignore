@@ -3,3 +3,4 @@
 *.idsig
 out/
 __pycache__/
+dist/*.zip
